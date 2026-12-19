@@ -1,0 +1,10 @@
+ultralytics
+lapx
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+torch
+PyYAML
+Pillow

@@ -1,0 +1,8 @@
+__pycache__/
+*.pt
+*.onnx
+runs/
+*.avi
+*.mp4
+traffic_telemetry.csv
+vehicle_tracks_summary.csv
